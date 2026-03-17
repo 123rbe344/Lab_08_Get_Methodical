@@ -1,15 +1,14 @@
 import java.util.Scanner;
-public class Safeinput
+public class SafeInput
 {
     public static String getNonZeroLenString(Scanner pipe, String prompt)
     {
         String retString = "";
         do
         {
-            System.out.print("\n" + prompt + ": ");
+            System.out.print("\n" +prompt + " ");
             retString = pipe.nextLine();
-        }
-        while(retString.length() == 0);
+        }while(retString.length() == 0);
         return retString;
     }
     public static int getInt(Scanner pipe, String prompt)
